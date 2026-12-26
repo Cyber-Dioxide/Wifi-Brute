@@ -11,30 +11,7 @@ A tool to crack a wifi password with a help of wordlist. This may take long to c
 * https://rumble.com/embed/v26ifyc/?pub=1teq9a
 * Check out the latest Blog on Wifi Hacking with WifiBrute
 * [Hack Wifi In  A Click](https://www.cyox2.com/2023/11/wifi-hacking-hacking-your-neeighbours.html)
-# Service
-* Get a paid worlds best top rated hacking course dm me on instagram @coding_memz
-* Get easy and working wifi hacking course dm me on instagram @coding_memz
-* Get 14M password lost containing worlds top used passwords dm me on instagram @coding_memz
 
-# Update
-This tool is no longer updated, i have created ore advanced and fast version of it for windows. If you are intrested to buy dm me on telegram @coding_memz
-![Screenshot 2023-07-13 151642](https://github.com/Cyber-Dioxide/Wifi-Brute/assets/93708296/10954859-f9d4-4312-8e2e-a64a89149532)
-
-# 🙌 Donate to Support Development
-
-If you find this tool useful and want to support future updates, you can donate in crypto:
-
-    BTC: 364wCdw46JBGwtk674N4Cj87ErWNVTNvBc
-
-    ETH: 0x4d2c6d55a7ab2874ef5fd172d78da6e553ab9126
-
-    USDT (TRC20): TSgLpf9AawGLnHYRFhp5XqNgLVk7Y7kZBg
-
-    SOL: 3VGJAH5n8NJFKFoC4GPZWay8QJrL5upd33i7WHMpcGpv
-
-    LTC: MASRzRJPy9UxuagdXqzcY9N89NvPMUreNj
-
-Your support helps keep the project alive and free for everyone. Thank you!
 
 # Telegram
 * Join Telegram Channel https://t.me/cyox2
@@ -52,10 +29,3 @@ Your support helps keep the project alive and free for everyone. Thank you!
 
 ! Enjoy !
 
-# Screenshot
-![Screenshot (192)](https://user-images.githubusercontent.com/93708296/148902317-f1dc07af-0af3-4648-97b1-9c9dd79163f1.png)
-![Screenshot (282)](https://user-images.githubusercontent.com/93708296/183288408-f1b6dd99-b83b-44b0-8bb1-c807040bf08a.png)
-
-
-# Help
-For any support/help iam mostly active on Instagram @cyber_dioxide , @coding_memz
